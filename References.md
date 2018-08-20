@@ -1,0 +1,2 @@
+### Application Insight - useful queries
+* [https://docs.loganalytics.io/docs/Learn/Getting-Started/Getting-started-with-queries](https://docs.loganalytics.io/docs/Learn/Getting-Started/Getting-started-with-queries)
