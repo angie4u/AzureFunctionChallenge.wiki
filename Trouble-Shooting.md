@@ -16,3 +16,4 @@ module.exports = async function (context, req) {
 찾아보니 Azure Function의 런타임이 최신것이 아니거나, Node Version 문제 때문일 수 있다. 
 현재 Node Version은 8.9.4 이지만, Azure Function의 런타임이 버전 1 이므로 이 버전을 업데이트 해주어야 할 것 같다. 
 * [https://github.com/Azure/azure-functions-host/issues/2578](https://github.com/Azure/azure-functions-host/issues/2578)
+현재 설치된 Azure Functions의 런타임을 알고 싶다면 cli에서 func라고 입력하면 된다. 
