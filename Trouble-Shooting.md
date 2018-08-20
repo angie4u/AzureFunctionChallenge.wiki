@@ -18,3 +18,8 @@ module.exports = async function (context, req) {
 * [https://github.com/Azure/azure-functions-host/issues/2578](https://github.com/Azure/azure-functions-host/issues/2578)
 
 현재 설치된 Azure Functions의 런타임을 알고 싶다면 cli에서 func라고 입력하면 된다. 
+
+Function runtime을 바꾸는 가장 쉬운 방법은 Application Settings에서 아래의 값을 다음과 같이 바꾸어주는 것이다. 
+```
+FUNCTIONS_EXTENSION_VERSION = beta
+```
